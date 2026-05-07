@@ -1,9 +1,15 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>App</title>
+    <title>Як прибрати БЛОК НА ЗАПИС ВІДЕО</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
     <link
       rel="stylesheet"
       href="node_modules/modern-normalize/modern-normalize.css"
@@ -11,10 +17,199 @@
     <link rel="stylesheet" href="./src/css/styles.css" />
   </head>
   <body>
-    <header class="header"><div class="container"></div></header>
     <main>
-      <section></section>
+      <section class="video-training" aria-labelledby="video-training-title">
+        <div class="video-training__inner">
+          <div class="video-training__top">
+            <p class="video-training__step">
+              <span class="video-training__step-accent">Крок #1</span>
+              <span>Перегляньте відео-тренінг і дізнайтесь:</span>
+            </p>
+
+            <header class="video-training__header">
+              <p class="video-training__eyebrow">Як прибрати</p>
+
+              <h2 class="video-training__title" id="video-training-title">
+                Блок на<br />
+                запис відео
+              </h2>
+
+              <p class="video-training__subtitle">
+                і пробити стелю<br />
+                реалізації і фінансів
+              </p>
+            </header>
+
+            <div class="video-training__background-words" aria-hidden="true">
+              <span
+                class="video-training__background-word video-training__background-word--first"
+              >
+                що скажуть
+              </span>
+              <span
+                class="video-training__background-word video-training__background-word--second"
+              >
+                не зараз
+              </span>
+              <span
+                class="video-training__background-word video-training__background-word--third"
+              >
+                страх
+              </span>
+            </div>
+
+            <ul class="video-training__list">
+              <li class="item-divider"></li>
+              <li class="video-training__item">
+                <picture>
+                  <source
+                    srcset="./src/img/img-1-2x.png"
+                    media="(min-resolution: 2dppx)"
+                  />
+                  <img
+                    class="video-training__item-icon"
+                    src="./src/img/img-1-1x.png"
+                    alt=""
+                    width="30"
+                    height="30"
+                    aria-hidden="true"
+                  />
+                </picture>
+
+                <div class="video-training__item-content">
+                  <p class="video-training__item-title">
+                    <strong>Ви</strong> досвідчена експертка або підприємиця
+                  </p>
+
+                  <p class="video-training__item-text width">
+                    Ви знаєте, що проявлення, публічність, ОБ —
+                    <strong>Ваша головна точка росту</strong>
+                  </p>
+                </div>
+              </li>
+              <li class="item-divider"></li>
+              <li class="video-training__item">
+                <picture>
+                  <source
+                    srcset="./src/img/img-2-2x.png"
+                    media="(min-resolution: 2dppx)"
+                  />
+                  <img
+                    class="video-training__item-icon"
+                    src="./src/img/img-2-1x.png"
+                    alt=""
+                    width="30"
+                    height="30"
+                    aria-hidden="true"
+                  />
+                </picture>
+
+                <div class="video-training__item-content">
+                  <p class="video-training__item-title">
+                    За останні 2–3 роки Ви перепробували все що можливо,
+                  </p>
+
+                  <p class="video-training__item-text">
+                    <strong>
+                      АЛЕ досі відкладаєте зйомку через напругу, страх і
+                      внутрішній стоп
+                    </strong>
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="video-training__video" aria-label="Відео-тренінг">
+            <script src="https://fast.wistia.com/player.js" async></script>
+            <script
+              src="https://fast.wistia.com/embed/00jvpjz3ry.js"
+              async
+              type="module"
+            ></script>
+            <style>
+              wistia-player[media-id='00jvpjz3ry']:not(:defined) {
+                background: center / contain no-repeat
+                  url('https://fast.wistia.com/embed/medias/00jvpjz3ry/swatch');
+                display: block;
+                filter: blur(5px);
+                padding-top: 56.25%;
+              }
+            </style>
+            <wistia-player media-id="00jvpjz3ry"></wistia-player>
+          </div>
+
+          <aside class="video-training__note">
+            <picture>
+              <source
+                srcset="./src/img/img-3-2x.png"
+                media="(min-resolution: 2dppx)"
+              />
+              <img
+                class="video-training__note-icon"
+                src="./src/img/img-3-1x.png"
+                alt=""
+                width="46"
+                height="46"
+                aria-hidden="true"
+              />
+            </picture>
+
+            <p class="video-training__note-text">
+              У відео ви дізнайтесь, як трансформувати <br />
+              <strong
+                >блок проявлення з відкладання до легкого проявлення,</strong
+              >
+              всього за 2–6 сесій Нейро-Коучингу
+            </p>
+          </aside>
+        </div>
+      </section>
+      <section class="booking-step" aria-labelledby="booking-step-title">
+        <div class="booking-step__inner">
+          <div class="booking-step__content">
+            <p class="booking-step__label">
+              <span class="booking-step__label-accent">Крок #2</span>
+              <span>Забронюйте місце на особистий розбір</span>
+            </p>
+
+            <header class="booking-step__header">
+              <p class="booking-step__intro">
+                <span>45 хвилин зустріч</span>
+                <strong>аналізу і розробки конкретно</strong>
+              </p>
+
+              <h2 class="booking-step__title" id="booking-step-title">
+                Вашого плану<br />
+                розблокування
+              </h2>
+
+              <p class="booking-step__subtitle">і головних точок росту</p>
+            </header>
+            <img
+              class="booking-step__arrow"
+              src="./src/img/arrow.svg"
+              alt=""
+              width="28"
+              height="29"
+              aria-hidden="true"
+            />
+
+            <div class="booking-step__action">
+              <a
+                class="booking-step__button"
+                href="https://clear-path-unblocked.lovable.app"
+              >
+                Забронювати місце
+              </a>
+
+              <p class="booking-step__note">
+                доступні лише декілька слотів на тиждень
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
-    <footer class="footer"><div class="container"></div></footer>
   </body>
 </html>
