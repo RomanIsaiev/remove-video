@@ -108,6 +108,7 @@ body {
 
 .video-training__title {
   margin: 0;
+  padding-top: 0.4rem;
   color: #d9b883;
   font-family: 'Bebas Neue Cyrillic';
   font-size: 3.9375rem;
@@ -129,7 +130,7 @@ body {
 
 .video-training__subtitle {
   max-width: 13.75rem;
-  margin: 0.25rem 0 0;
+  margin: -0.5rem 0 0;
   font-size: 1.375rem;
   line-height: 1.2;
   font-weight: 500;
